@@ -1,0 +1,157 @@
+.jogo21 {
+  min-height: 100vh;
+  padding: 20px;
+  background: radial-gradient(circle, #0a4d26 0%, #063119 100%);
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.jogo21-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.jogo21-header h1 {
+  font-size: 30px;
+  letter-spacing: 1px;
+}
+
+.jogo21-btn {
+  border: 0;
+  border-radius: 9px;
+  padding: 11px 16px;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.jogo21-btn:hover:not(:disabled) {
+  filter: brightness(1.15);
+  transform: translateY(-2px);
+}
+
+.jogo21-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.jogo21-btn-voltar {
+  background: #d00000;
+}
+
+.jogo21-btn-nova,
+.jogo21-btn-comprar {
+  background: #2563eb;
+}
+
+.jogo21-btn-parar {
+  background: #16a34a;
+}
+
+.jogo21-mesa {
+  width: min(900px, 100%);
+  margin: 32px auto 0;
+  padding: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 24px;
+  background: rgba(0, 0, 0, 0.2);
+  box-shadow: inset 0 0 32px rgba(0, 0, 0, 0.18);
+}
+
+.jogo21-mao + .jogo21-mao {
+  margin-top: 30px;
+}
+
+.jogo21-mao-titulo {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.jogo21-mao-titulo h2 {
+  font-size: 21px;
+}
+
+.jogo21-mao-titulo span {
+  color: #fde68a;
+  font-weight: 700;
+}
+
+.jogo21-cartas {
+  display: flex;
+  min-height: 174px;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  border-radius: 16px;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.jogo21-carta {
+  width: 112px;
+  height: 158px;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
+}
+
+.jogo21-resultado {
+  margin-top: 24px;
+  color: #fde68a;
+  font-size: 22px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.jogo21-acoes {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.jogo21-regra {
+  margin-top: 18px;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 14px;
+  text-align: center;
+}
+
+@media (max-width: 560px) {
+  .jogo21 {
+    padding: 14px;
+  }
+
+  .jogo21-header {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .jogo21-header h1 {
+    order: -1;
+    width: 100%;
+    text-align: center;
+  }
+
+  .jogo21-mesa {
+    margin-top: 22px;
+    padding: 18px 14px;
+  }
+
+  .jogo21-carta {
+    width: 82px;
+    height: 116px;
+  }
+
+  .jogo21-cartas {
+    min-height: 132px;
+    gap: 10px;
+  }
+}
